@@ -1,8 +1,12 @@
 # Saturday 5 December 2026 — The World in One Day
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/nomnom11/makefun-news-image-20261205-v2/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/nomnom11/makefun-news-image-20261205-v2/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
 make.fun bounty entry: **news-image-20261205** — "Sum up 5 December's world
 news in one image". This is the v2 resubmit: a new entry built from the
-actual results of Saturday 5 December 2026.
+actual results of Saturday 5 December 2026. Bounty page: https://make.fun/bounty/news-image-20261205
 
 ## The image
 
